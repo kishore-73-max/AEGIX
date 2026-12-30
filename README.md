@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/aegix-banner.png" width="100%" alt="AEGIX - Memory-Powered Cybercrime Investigation Intelligence">
+</p>
+
 # AEGIX
 
 ### Memory-Powered Cybercrime Investigation Intelligence
